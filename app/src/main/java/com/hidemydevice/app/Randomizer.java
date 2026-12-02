@@ -54,7 +54,7 @@ final class Randomizer {
             {"40460", "Vodafone Idea", "in", "91", "Asia/Kolkata", "24.5810", "73.7250"}, // Sundarwas / Madri
 // BSNL Rajasthan Circle (MCC+MNC: 40459) - Udaipur Locations
             {"40459", "BSNL", "in", "91", "Asia/Kolkata", "24.5854", "73.7125"},          // Udaipur City Center
-            {"40459", "BSNL", "in", "91", "Asia/Kolkata", "24.5910", "73.6880"}           // Panchwati / Court Chauraha
+            {"40459", "BSNL", "in", "91", "Asia/Kolkata", "24.5910", "73.6880"},           // Panchwati / Court Chauraha
         {"405854", "Jio", "in", "91", "Asia/Kolkata", "19.0760", "72.8777"},
         {"405855", "Jio", "in", "91", "Asia/Kolkata", "19.0760", "72.8777"},
         {"40420", "Vodafone Idea", "in", "91", "Asia/Kolkata", "19.0760", "72.8777"},
