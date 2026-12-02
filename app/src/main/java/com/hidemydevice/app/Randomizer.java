@@ -75,6 +75,76 @@ final class Randomizer {
             {"google", "Google", "Pixel 8 Pro", "husky", "husky", "husky", "husky", "AP2A.240905.003", "12231197", "2024-09-05"},
             {"samsung", "samsung", "SM-S918B", "dm3q", "dm3qxxx", "kalama", "qcom", "UP1A.231005.007", "S918BXXU5CXD1", "2024-08-01"},
             {"samsung", "samsung", "SM-A546B", "a54x", "a54xnaxx", "s5e8835", "s5e8835", "UP1A.231005.007", "A546BXXU5CXD2", "2024-08-01"},
+            {"POCO", "Xiaomi", "MZB09C6IN", "ares", "aresin", "mt6893", "mt6893", "TP1A.220624.014", "V14.0.5.0.TKJINXM", "2024-05-01"},         // POCO F3 GT
+            {"POCO", "Xiaomi", "22021211RI", "munch", "munch_in", "kona", "qcom", "UKQ1.230804.001", "V816.0.6.0.ULMINXM", "2024-07-01"},        // POCO F4 5G
+            {"POCO", "Xiaomi", "23049PCD8I", "marble", "marblein", "taro", "qcom", "UKQ1.230804.001", "V816.0.7.0.UMRINXM", "2024-08-01"},       // POCO F5 5G
+            {"POCO", "Xiaomi", "24069PC21I", "peridot", "peridot_in", "pineapple", "qcom", "UKQ1.240116.001", "V816.0.5.0.UNPINXM", "2024-09-01"},// POCO F6 5G
+            {"POCO", "Xiaomi", "22111317PI", "redwood", "redwoodin", "lahaina", "qcom", "UKQ1.230804.001", "V816.0.5.0.UMSINXM", "2024-08-01"},  // POCO X5 Pro 5G
+            {"POCO", "Xiaomi", "23122PCD1I", "garnet", "garnetin", "parrot", "qcom", "UKQ1.231003.002", "V816.0.6.0.UNRINXM", "2024-08-01"},     // POCO X6 5G
+            {"POCO", "Xiaomi", "2311DRK48I", "duchamp", "duchamp_in", "mt6897", "mt6897", "UP1A.230905.011", "V816.0.9.0.UNLINXM", "2024-09-01"},// POCO X6 Pro 5G
+            {"POCO", "Xiaomi", "23076PC4BI", "sky", "sky_in", "kalama", "qcom", "UKQ1.230917.001", "V816.0.6.0.UMWINXM", "2024-08-01"},          // POCO M6 Pro 5G
+            {"POCO", "Xiaomi", "23128PC33I", "gust", "gust_in", "mt6768", "mt6768", "UP1A.231005.007", "V816.0.4.0.UGPINXM", "2024-07-01"},        // POCO C65
+
+            // Redmi & Xiaomi (Indian Retail Variants)
+            {"Redmi", "Xiaomi", "22101316I", "ruby", "rubyin", "mt6877", "mt6877", "UP1A.231005.007", "V816.0.4.0.UMOINXM", "2024-07-01"},       // Redmi Note 12 Pro 5G
+            {"Redmi", "Xiaomi", "2312DRA50I", "garnet", "garnetin", "parrot", "qcom", "UKQ1.231003.002", "V816.0.6.0.UNRINXM", "2024-08-01"},    // Redmi Note 13 Pro 5G
+            {"Redmi", "Xiaomi", "23090RA98I", "zircon", "zircon_in", "mt6886", "mt6886", "UP1A.230905.011", "V816.0.5.0.UNOINXM", "2024-08-01"}, // Redmi Note 13 Pro+ 5G
+            {"Redmi", "Xiaomi", "2312DRN51I", "gold", "gold_in", "mt6833", "mt6833", "UP1A.231005.007", "V816.0.5.0.UNQINXM", "2024-08-01"},     // Redmi Note 13 5G
+            {"Redmi", "Xiaomi", "23076RN4BI", "sky", "sky_in", "kalama", "qcom", "UKQ1.230917.001", "V816.0.7.0.UMWINXM", "2024-08-01"},         // Redmi 12 5G
+            {"Redmi", "Xiaomi", "2406ERN9CI", "breeze", "breeze_in", "parrot", "qcom", "UKQ1.231003.002", "V816.0.4.0.UNUINXM", "2024-08-01"},   // Redmi 13 5G
+            {"Xiaomi", "Xiaomi", "2210132G", "fuxi", "fuxi_in", "kalama", "qcom", "UKQ1.230804.001", "V816.0.8.0.UMCINXM", "2024-09-01"},        // Xiaomi 13 Pro
+            {"Xiaomi", "Xiaomi", "23127PN0CG", "houji", "houji_in", "pineapple", "qcom", "UKQ1.231003.002", "V816.0.7.0.UNCINXM", "2024-09-01"}, // Xiaomi 14
+            {"Xiaomi", "Xiaomi", "24053PY09I", "chenfeng", "chenfeng_in", "pineapple", "qcom", "UKQ1.240116.001", "V816.0.4.0.UNJINXM", "2024-08-01"}, // Xiaomi 14 CIVI
+
+            // OnePlus (Indian Retail Variants)
+            {"OnePlus", "OnePlus", "CPH2447", "OP594DL1", "CPH2447IN", "kalama", "qcom", "UKQ1.230924.001", "CPH2447_14.0.0.810", "2024-08-05"},  // OnePlus 11 5G
+            {"OnePlus", "OnePlus", "CPH2487", "OP5913L1", "CPH2487IN", "taro", "qcom", "UKQ1.230924.001", "CPH2487_14.0.0.800", "2024-08-05"},     // OnePlus 11R 5G
+            {"OnePlus", "OnePlus", "CPH2573", "OP5961L1", "CPH2573IN", "pineapple", "qcom", "UKQ1.230924.001", "CPH2573_14.0.0.840", "2024-09-05"},// OnePlus 12
+            {"OnePlus", "OnePlus", "CPH2585", "OP5958L1", "CPH2585IN", "kalama", "qcom", "UKQ1.230924.001", "CPH2585_14.0.0.830", "2024-09-05"},   // OnePlus 12R
+            {"OnePlus", "OnePlus", "CPH2491", "OP595DL1", "CPH2491IN", "mt6983", "mt6983", "UP1A.231005.007", "CPH2491_14.0.0.610", "2024-08-05"}, // OnePlus Nord 3 5G
+            {"OnePlus", "OnePlus", "CPH2467", "OP591BL1", "CPH2467IN", "holi", "qcom", "UKQ1.230924.001", "CPH2467_14.0.0.802", "2024-08-05"},     // OnePlus Nord CE 3 Lite
+            {"OnePlus", "OnePlus", "CPH2613", "OP5D2BL1", "CPH2613IN", "crow", "qcom", "UKQ1.230924.001", "CPH2613_14.0.1.608", "2024-08-05"},     // OnePlus Nord CE4
+            {"OnePlus", "OnePlus", "CPH2661", "OP5D3BL1", "CPH2661IN", "pineapple", "qcom", "UKQ1.230924.001", "CPH2661_14.1.0.402", "2024-09-05"},// OnePlus Nord 4
+
+            // Samsung Galaxy (Indian Retail Variants)
+            {"samsung", "samsung", "SM-S918B", "dm3q", "dm3qxx", "kalama", "qcom", "UP1A.231005.007", "S918BXXU6CXH7", "2024-09-01"},           // Galaxy S23 Ultra
+            {"samsung", "samsung", "SM-S928B", "e3q", "e3qxxx", "pineapple", "qcom", "UP1A.231005.007", "S928BXXU3AXH7", "2024-09-01"},          // Galaxy S24 Ultra
+            {"samsung", "samsung", "SM-S921B", "e1s", "e1sxxx", "s5e9945", "s5e9945", "UP1A.231005.007", "S921BXXU3AXH7", "2024-09-01"},         // Galaxy S24
+            {"samsung", "samsung", "SM-S711B", "r11s", "r11sxxx", "s5e9925", "s5e9925", "UP1A.231005.007", "S711BXXU4DXG2", "2024-08-01"},       // Galaxy S23 FE
+            {"samsung", "samsung", "SM-A546E", "a54x", "a54xnsxx", "s5e8835", "s5e8835", "UP1A.231005.007", "A546EXXU8CXG1", "2024-08-01"},      // Galaxy A54 5G
+            {"samsung", "samsung", "SM-A556E", "a55x", "a55xnsxx", "s5e8845", "s5e8845", "UP1A.231005.007", "A556EXXU4AXH1", "2024-09-01"},      // Galaxy A55 5G
+            {"samsung", "samsung", "SM-A356E", "a35x", "a35xnsxx", "s5e8835", "s5e8835", "UP1A.231005.007", "A356EXXU3AXH2", "2024-08-01"},      // Galaxy A35 5G
+            {"samsung", "samsung", "SM-M346B", "m34x", "m34xdd", "s5e8825", "s5e8825", "UP1A.231005.007", "M346BXXU4CXF1", "2024-07-01"},        // Galaxy M34 5G
+            {"samsung", "samsung", "SM-M356B", "m35x", "m35xdd", "s5e8835", "s5e8835", "UP1A.231005.007", "M356BXXU2AXG3", "2024-08-01"},        // Galaxy M35 5G
+            {"samsung", "samsung", "SM-E546B", "f54x", "f54xdd", "s5e8835", "s5e8835", "UP1A.231005.007", "E546BXXU5CXG1", "2024-08-01"},        // Galaxy F54 5G
+
+            // Realme (Indian Retail Variants)
+            {"realme", "realme", "RMX3851", "RE5C9CL1", "RMX3851IN", "pineapple", "qcom", "UKQ1.230924.001", "RMX3851_14.0.1.608", "2024-08-05"},// Realme GT 6
+            {"realme", "realme", "RMX3853", "RE5C9DL1", "RMX3853IN", "pineapple", "qcom", "UKQ1.230924.001", "RMX3853_14.0.1.605", "2024-08-05"},// Realme GT 6T
+            {"realme", "realme", "RMX3840", "RE5C4BL1", "RMX3840IN", "parrot", "qcom", "UKQ1.230924.001", "RMX3840_14.0.0.810", "2024-08-05"},   // Realme 12 Pro+ 5G
+            {"realme", "realme", "RMX3842", "RE5C4DL1", "RMX3842IN", "parrot", "qcom", "UKQ1.230924.001", "RMX3842_14.0.0.805", "2024-08-05"},   // Realme 12 Pro 5G
+            {"realme", "realme", "RMX3867", "RE5C51L1", "RMX3867IN", "mt6877", "mt6877", "UP1A.231005.007", "RMX3867_14.0.0.512", "2024-07-05"}, // Realme Narzo 70 Pro 5G
+            {"realme", "realme", "RMX3997", "RE5C91L1", "RMX3997IN", "mt6835", "mt6835", "UP1A.231005.007", "RMX3997_14.0.0.410", "2024-07-05"}, // Realme P1 5G
+
+            // Vivo & iQOO (Indian Retail Variants)
+            {"vivo", "vivo", "V2307", "PD2307F_EX", "PD2307F_EX", "mt6985", "mt6985", "UP1A.231005.007", "PD2307F_EX_A_14.0.12.2", "2024-08-01"}, // Vivo V29 Pro
+            {"vivo", "vivo", "V2319", "PD2319F_EX", "PD2319F_EX", "crow", "qcom", "UP1A.231005.007", "PD2319F_EX_A_14.0.11.4", "2024-08-01"},     // Vivo V30
+            {"vivo", "vivo", "V2318", "PD2318F_EX", "PD2318F_EX", "mt6985", "mt6985", "UP1A.231005.007", "PD2318F_EX_A_14.0.12.5", "2024-08-01"}, // Vivo V30 Pro
+            {"vivo", "vivo", "V2324", "PD2324F_EX", "PD2324F_EX", "mt6989", "mt6989", "UP1A.231005.007", "PD2324F_EX_A_14.0.14.8", "2024-09-01"}, // Vivo X100
+            {"vivo", "vivo", "V2332", "PD2332F_EX", "PD2332F_EX", "holi", "qcom", "UP1A.231005.007", "PD2332F_EX_A_14.0.9.4", "2024-07-01"},      // Vivo T3x 5G
+            {"iQOO", "vivo", "I2218", "PD2243F_EX", "PD2243F_EX", "kalama", "qcom", "UP1A.231005.007", "PD2243F_EX_A_14.0.10.4", "2024-08-01"},   // iQOO Neo 7 Pro
+            {"iQOO", "vivo", "I2304", "PD2338F_EX", "PD2338F_EX", "kalama", "qcom", "UP1A.231005.007", "PD2338F_EX_A_14.0.11.2", "2024-08-01"},   // iQOO Neo 9 Pro
+            {"iQOO", "vivo", "I2301", "PD2309F_EX", "PD2309F_EX", "pineapple", "qcom", "UP1A.231005.007", "PD2309F_EX_A_14.0.13.5", "2024-09-01"},// iQOO 12 5G
+            {"iQOO", "vivo", "I2303", "PD2352F_EX", "PD2352F_EX", "mt6886", "mt6886", "UP1A.231005.007", "PD2352F_EX_A_14.0.10.1", "2024-08-01"},   // iQOO Z9 5G
+
+            // Motorola, Nothing & Pixel (Indian Retail Variants)
+            {"motorola", "motorola", "XT2403-1", "eqs", "eqs_g", "crow", "qcom", "U2UMS34.27-38-1", "38-1", "2024-08-01"},                         // Moto Edge 50 Pro
+            {"motorola", "motorola", "XT2429-2", "cusco", "cusco_g", "parrot", "qcom", "U1UUS34.23-15", "23-15", "2024-07-01"},                   // Moto Edge 50 Fusion
+            {"motorola", "motorola", "XT2431-3", "malmo", "malmo_g", "holi", "qcom", "U1UOS34.74-14", "74-14", "2024-07-01"},                     // Moto G85 5G
+            {"Nothing", "Nothing", "A065", "Pong", "PongIND", "taro", "qcom", "UP1A.231005.007", "2408281910", "2024-08-01"},                     // Nothing Phone (2)
+            {"Nothing", "Nothing", "A142", "Pacman", "PacmanIND", "mt6886", "mt6886", "UP1A.231005.007", "2408211520", "2024-08-01"},             // Nothing Phone (2a)
+            {"google", "Google", "Pixel 7", "panther", "panther", "panther", "panther", "AP2A.240905.003", "12231197", "2024-09-05"},              // Google Pixel 7
+            {"google", "Google", "Pixel 7a", "lynx", "lynx", "lynx", "lynx", "AP2A.240905.003", "12231197", "2024-09-05"},
             {"samsung", "samsung", "SM-G991B", "o1s", "o1sxxx", "exynos2100", "exynos2100", "UP1A.231005.007", "G991BXXS9DXD1", "2024-07-01"},
             {"OnePlus", "OnePlus", "CPH2449", "OP594DL1", "CPH2449", "kalama", "qcom", "UKQ1.230924.001", "CPH2449_14.0.0.700", "2024-08-05"},
             {"Xiaomi", "Xiaomi", "2201123G", "cupid", "cupid", "taro", "qcom", "UKQ1.230804.001", "V816.0.3.0.ULCMIXM", "2024-07-01"},
