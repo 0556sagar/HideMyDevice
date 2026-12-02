@@ -32,6 +32,9 @@ final class Randomizer {
             {"20801", "Orange F", "fr", "33", "Europe/Paris", "48.8566", "2.3522"},
             {"22210", "Vodafone IT", "it", "39", "Europe/Rome", "41.9028", "12.4964"},
             {"40445", "Airtel", "in", "91", "Asia/Kolkata", "19.0760", "72.8777"},
+            {"405854", "Jio", "in", "91", "Asia/Kolkata", "19.0760", "72.8777"},
+        {"405855", "Jio", "in", "91", "Asia/Kolkata", "19.0760", "72.8777"},
+        {"40420", "Vodafone Idea", "in", "91", "Asia/Kolkata", "19.0760", "72.8777"},
             {"50501", "Telstra", "au", "61", "Australia/Sydney", "-33.8688", "151.2093"},
     };
 
