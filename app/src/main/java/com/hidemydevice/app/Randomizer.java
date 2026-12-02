@@ -153,12 +153,17 @@ final class Randomizer {
             {"Nokia", "HMD Global", "Nokia G42 5G", "RHO_sprout", "RHO_00WW", "holi", "qcom", "U1TOS34.37-10-2", "2f1a9", "2024-05-05"},
     };
 
-    private static final String[] SSID_PREFIXES = {
+        private static final String[] SSID_PREFIXES = {
             "TP-Link", "NETGEAR", "Linksys", "ASUS", "DIRECT", "HomeWiFi", "Tenda", "dlink"
     };
 
-    private Randomizer() {
-    }
+    // ADD THIS NEW ARRAY RIGHT HERE:
+    private static final String[] NAMES = {
+            "aarav", "rohan", "vikram", "rahul", "amit", "ankit", "aditya", "karan",
+            "siddharth", "varun", "nikhil", "sahil", "deepak", "manish", "suresh", "rajesh",
+            "priya", "neha", "pooja", "anjali", "kavita", "sneha", "divya", "shruti",
+            "nishant", "tushar", "gaurav", "abhishek", "mayank", "vivek", "harsh", "yash"
+    };
 
     /**
      * A new value for {@code field}, together with the fields that are only believable when they
@@ -315,14 +320,13 @@ final class Randomizer {
                 return "com.google.android.inputmethod.latin/.LatinIME";
             case HIDDEN_KEYBOARDS:
                 return "com.baidu.input,com.sohu.inputmethod.sogou";
-            case HIDDEN_APPS:
+                        case HIDDEN_APPS:
                 return "com.topjohnwu.magisk,org.meowcat.edxp.manager";
             case VIRTUAL_GMAIL:
-                return "user" + chars(DIGITS, 6) + "@gmail.com";
+                // REPLACE OLD LINE WITH THIS:
+                return pick(NAMES) + chars(DIGITS, 4 + RANDOM.nextInt(3)) + "@gmail.com";
             case PROXY_HOST:
                 return "192.168.1." + (10 + RANDOM.nextInt(200));
-            case PROXY_PORT:
-                return "8080";
             case PROXY_TYPE:
                 return "HTTP";
             default:
