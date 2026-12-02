@@ -32,7 +32,30 @@ final class Randomizer {
             {"20801", "Orange F", "fr", "33", "Europe/Paris", "48.8566", "2.3522"},
             {"22210", "Vodafone IT", "it", "39", "Europe/Rome", "41.9028", "12.4964"},
             {"40445", "Airtel", "in", "91", "Asia/Kolkata", "19.0760", "72.8777"},
-            {"405854", "Jio", "in", "91", "Asia/Kolkata", "19.0760", "72.8777"},
+            {"40470", "Airtel", "in", "91", "Asia/Kolkata", "24.5854", "73.7125"},        // Udaipur City Center
+            {"40470", "Airtel", "in", "91", "Asia/Kolkata", "24.5764", "73.6835"},        // Lake Pichola / Old City
+            {"40470", "Airtel", "in", "91", "Asia/Kolkata", "24.6005", "73.6780"},        // Fateh Sagar / Ambamata
+            {"40470", "Airtel", "in", "91", "Asia/Kolkata", "24.5580", "73.7130"},        // Hiran Magri Sector 4-6
+            {"40470", "Airtel", "in", "91", "Asia/Kolkata", "24.5880", "73.7480"},        // Pratap Nagar
+            {"40470", "Airtel", "in", "91", "Asia/Kolkata", "24.6210", "73.7150"},        // Sukher / Bhuwana
+            {"40470", "Airtel", "in", "91", "Asia/Kolkata", "24.5830", "73.6960"},        // Surajpole / Udiapole
+            {"40470", "Airtel", "in", "91", "Asia/Kolkata", "24.6180", "73.8960"},        // Dabok (Udaipur Airport)
+// Reliance Jio Rajasthan Circle (MCC+MNC: 405868) - Udaipur Locations
+            {"405868", "Jio", "in", "91", "Asia/Kolkata", "24.5854", "73.7125"},          // Udaipur City Center
+            {"405868", "Jio", "in", "91", "Asia/Kolkata", "24.5890", "73.6940"},          // Chetak Circle / Hathipole
+            {"405868", "Jio", "in", "91", "Asia/Kolkata", "24.6020", "73.7180"},          // Shobhagpura / 100 Ft Rd
+            {"405868", "Jio", "in", "91", "Asia/Kolkata", "24.5440", "73.7020"},          // Goverdhan Villas / Savina
+            {"405868", "Jio", "in", "91", "Asia/Kolkata", "24.5870", "73.7330"},          // University Rd / Ayad
+            {"405868", "Jio", "in", "91", "Asia/Kolkata", "24.5713", "73.6915"},          // Bapu Bazar / Ghantaghar
+// Vodafone Idea / Vi Rajasthan Circle (MCC+MNC: 40460) - Udaipur Locations
+            {"40460", "Vodafone Idea", "in", "91", "Asia/Kolkata", "24.5854", "73.7125"}, // Udaipur City Center
+            {"40460", "Vodafone Idea", "in", "91", "Asia/Kolkata", "24.5960", "73.6910"}, // Fatehpura / Saheli Marg
+            {"40460", "Vodafone Idea", "in", "91", "Asia/Kolkata", "24.5650", "73.7060"}, // Reti Stand / Sector 11
+            {"40460", "Vodafone Idea", "in", "91", "Asia/Kolkata", "24.5810", "73.7250"}, // Sundarwas / Madri
+// BSNL Rajasthan Circle (MCC+MNC: 40459) - Udaipur Locations
+            {"40459", "BSNL", "in", "91", "Asia/Kolkata", "24.5854", "73.7125"},          // Udaipur City Center
+            {"40459", "BSNL", "in", "91", "Asia/Kolkata", "24.5910", "73.6880"}           // Panchwati / Court Chauraha
+        {"405854", "Jio", "in", "91", "Asia/Kolkata", "19.0760", "72.8777"},
         {"405855", "Jio", "in", "91", "Asia/Kolkata", "19.0760", "72.8777"},
         {"40420", "Vodafone Idea", "in", "91", "Asia/Kolkata", "19.0760", "72.8777"},
             {"50501", "Telstra", "au", "61", "Australia/Sydney", "-33.8688", "151.2093"},
